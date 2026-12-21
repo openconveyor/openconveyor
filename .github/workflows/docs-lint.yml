@@ -34,7 +34,7 @@ jobs:
       # The file list and the glob mirror VALE_PATHS and VALE_GLOB in the
       # Makefile; keep them in step.
       - name: Run Vale
-        uses: errata-ai/vale-action@518a9136acc6e6668ce7c00d367051e0941e87ff # v3.0.0
+        uses: errata-ai/vale-action@c8d0903ea2284a85b26b152d5527817dab41f796 # v3.0.1
         # Fork pull requests get a read-only token and reviewdog cannot
         # post annotations; that must not fail the job.
         continue-on-error: true
@@ -47,7 +47,7 @@ jobs:
           filter_mode: nofilter
 
       - name: Setup Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
 
