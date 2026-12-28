@@ -14,7 +14,7 @@
 
 # The FROM line pins the base image to a minor tag plus a digest. Dependabot
 # (docker ecosystem, agents/*) updates both together.
-FROM node:26.13.0-bookworm-slim@sha256:add5c17c14752c54d2f3d519ec46a3815684d41c33f198bcb09fb998f7dcbf68
+FROM node:26.15.1-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214
 
 # The Claude Code CLI version is identical across the three reference agents.
 # A maintainer updates it by hand in chore(agents) PRs.
